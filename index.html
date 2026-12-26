@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>TradeCopy — Copy Trading Terminal</title>
+<meta name="description" content="TradeCopy demo — a copy-trading terminal for Indian markets: trader discovery, copy rules, risk controls, broker reconciliation, TradingView webhooks and WhatsApp/Telegram alerts.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235B6CFF'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='17' font-weight='800' fill='white' text-anchor='middle'%3EX%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/app.css?v=1">
+</head>
+<body>
+
+<div class="app" id="app">
+
+  <!-- ============================ Sidebar ============================ -->
+  <aside class="rail" id="rail">
+    <div class="rail-head">
+      <div class="logo-mark">X</div>
+      <div class="logo-txt">
+        <b>TradeCopy</b>
+        <span>Copy. Trade. Grow.</span>
+      </div>
+      <button class="rail-toggle" id="railToggle" aria-label="Collapse sidebar"></button>
+    </div>
+    <nav class="rail-scroll" id="nav" aria-label="Main navigation"></nav>
+    <div class="rail-foot">
+      <div class="promo-mini">
+        <b>Invite &amp; Earn</b>
+        <p>Share your link. You and your friend both earn reward credits.</p>
+        <button class="btn primary sm block" id="inviteBtn">Invite now</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============================ Main ============================ -->
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn" id="mobileNav" aria-label="Open menu" style="display:none"></button>
+      <div class="greet">
+        <h1 id="greetLine">Good morning, Arjun <span aria-hidden="true">👋</span></h1>
+        <p>Track, copy and grow with verified traders</p>
+      </div>
+
+      <div class="tick-wrap">
+        <div class="mkt">
+          <span class="pulse" id="mktPulse"></span>
+          <div>
+            <b id="mktState">Market is Open</b>
+            <small id="mktSession">NSE 09:30:45 AM</small>
+          </div>
+        </div>
+        <div id="tickers" style="display:flex;gap:20px"></div>
+        <button class="icon-btn" id="themeBtn" aria-label="Switch theme"></button>
+        <button class="icon-btn" id="bellBtn" aria-label="Notifications"></button>
+        <button class="icon-btn" id="waBtn" aria-label="Send WhatsApp update" style="color:#25D366"></button>
+        <div class="who" id="whoBtn">
+          <div class="avatar" style="background:linear-gradient(135deg,#5B6CFF,#8B5CF6)">AP</div>
+          <div class="meta">
+            <b>Arjun Patel</b>
+            <span>Premium Plan</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="canvas" id="canvas">
+      <section class="screen" id="s-home"></section>
+      <section class="screen" id="s-discover"></section>
+      <section class="screen" id="s-trader"></section>
+      <section class="screen" id="s-copied"></section>
+      <section class="screen" id="s-live"></section>
+      <section class="screen" id="s-history"></section>
+      <section class="screen" id="s-watchlist"></section>
+      <section class="screen" id="s-positions"></section>
+      <section class="screen" id="s-holdings"></section>
+      <section class="screen" id="s-orders"></section>
+      <section class="screen" id="s-tradebook"></section>
+      <section class="screen" id="s-performance"></section>
+      <section class="screen" id="s-pnl"></section>
+      <section class="screen" id="s-riskanalytics"></section>
+      <section class="screen" id="s-reports"></section>
+      <section class="screen" id="s-riskcenter"></section>
+      <section class="screen" id="s-wallet"></section>
+      <section class="screen" id="s-transactions"></section>
+      <section class="screen" id="s-broker"></section>
+      <section class="screen" id="s-fox"></section>
+      <section class="screen" id="s-webhook"></section>
+      <section class="screen" id="s-alerts"></section>
+      <section class="screen" id="s-leaderboard"></section>
+      <section class="screen" id="s-mystrategy"></section>
+      <section class="screen" id="s-admin"></section>
+      <section class="screen" id="s-audit"></section>
+      <section class="screen" id="s-settings"></section>
+      <section class="screen" id="s-help"></section>
+    </main>
+  </div>
+</div>
+
+<!-- ============================ Overlays ============================ -->
+<div class="scrim" id="scrim"><div class="modal" id="modal"></div></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="assets/js/icons.js?v=1"></script>
+<script src="assets/js/charts.js?v=1"></script>
+<script src="assets/js/data.js?v=1"></script>
+<script src="assets/js/ui.js?v=1"></script>
+<script src="assets/js/screens-core.js?v=1"></script>
+<script src="assets/js/screens-portfolio.js?v=1"></script>
+<script src="assets/js/screens-analytics.js?v=1"></script>
+<script src="assets/js/screens-connect.js?v=1"></script>
+<script src="assets/js/screens-admin.js?v=1"></script>
+<script src="assets/js/app.js?v=1"></script>
+</body>
+</html>
